@@ -1,9 +1,8 @@
-![Screenshot 2023-12-13 at 4 30 32 PM](https://github.com/abhishek77in/ls-admin-ui-wiki/assets/56148328/49a3ff11-4055-4970-a276-90f5669da3c2)
+![Screenshot 2023-12-13 at 4 34 37 PM](https://github.com/abhishek77in/ls-admin-ui-wiki/assets/56148328/f34ff6a4-1687-47ca-9fa2-d07ee3036510)
+
 
 ```haml
 # Primary button (Purple)
--# Extra small
-%button.btn.btn-xs.btn-primary.focus:ring-indigo-300.focus:border-indigo-500.focus:ring-offset-0.focus:ring Extra small
 -# Small
 %button.btn.btn-sm.btn-primary.focus:ring-indigo-300.focus:border-indigo-500.focus:ring-offset-0.focus:ring small
 -# Base
