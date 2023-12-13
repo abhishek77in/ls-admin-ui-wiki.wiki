@@ -22,4 +22,5 @@
         %path{:d => "M6.5 13a6.5 6.5 0 110-13 6.5 6.5 0 010 13zm0-1a5.5 5.5 0 100-11 5.5 5.5 0 000 11z", "fill-rule" => "nonzero"}
         %path{:d => "M14.854 14.146a.5.5 0 11-.708.708l-3.758-3.758a.5.5 0 11.708-.708l3.758 3.758z"}
   %input.w-full.border.border-slate-300.rounded.py-2.pl-10.text-sm.text-gray-900{:placeholder => "Type here", :type => "text"}/
+
 ```
