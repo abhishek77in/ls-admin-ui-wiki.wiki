@@ -38,7 +38,7 @@
     %path{:d => "M12 4.5v15m7.5-7.5h-15", "stroke-linecap" => "round", "stroke-linejoin" => "round"}
   large
 
-# Secondary button with icon (Purple)
+# Secondary button with icon (White)
 -# Small
 %button.btn.btn-sm.btn-secondary.focus:ring-indigo-300.focus:border-indigo-500.focus:ring-offset-0.focus:ring
   %svg.w-4.h-4.mr-2{:fill => "none", :stroke => "currentColor", "stroke-width" => "1.5", :viewbox => "0 0 24 24", :xmlns => "http://www.w3.org/2000/svg"}
