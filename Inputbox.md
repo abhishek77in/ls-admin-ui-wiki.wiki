@@ -1,4 +1,6 @@
-![Screenshot 2023-12-13 at 3 52 18 PM](https://github.com/abhishek77in/ls-admin-ui-wiki/assets/56148328/8d910198-65c5-4af5-9d36-bc2fcfa7f01c)
+![Screenshot 2023-12-13 at 4 09 48 PM](https://github.com/abhishek77in/ls-admin-ui-wiki/assets/56148328/abcff1db-bad0-4a25-9e8a-241dcd70533a)
+
+
 ```haml
 -# Normal inputbox 
 %label.text-sm.text-gray-700.font-medium Label
