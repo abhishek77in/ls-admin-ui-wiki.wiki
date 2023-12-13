@@ -1,13 +1,12 @@
 ![Screenshot 2023-12-13 at 4 09 48 PM](https://github.com/abhishek77in/ls-admin-ui-wiki/assets/56148328/abcff1db-bad0-4a25-9e8a-241dcd70533a)
-
-
+### Normal inputbox
 ```haml
--# Normal inputbox 
 %label.text-sm.text-gray-700.font-medium Label
 %input.w-full.border.border-slate-300.rounded.py-2.pl-3.text-sm.text-gray-900{:placeholder => "Type here", :type => "text"}/
 ```
-```
--# Inline inputbox
+
+### Inline inputbox
+```haml
 .flex.items-center.mb-4
   .w-28
     %label.text-sm.text-gray-700.font-medium Select Lab
@@ -15,8 +14,8 @@
     %input.w-full.border.border-slate-300.rounded.py-2.pl-3.text-sm.text-gray-900{:placeholder => "Select Lab", :type => "text"}/
 ```
 
-```
--# Inputbox with search icon
+### Inputbox with search icon
+```haml
 %label.text-sm.text-gray-700.font-medium Label
 .relative
   .absolute.top-0.bottom-0.left-0.pl-3.flex.items-center.pointer-events-auto
