@@ -10,5 +10,14 @@
     %label.text-sm.text-gray-700.font-medium Select Lab
   .flex-grow
     %input.w-full.border.border-slate-300.rounded.py-2.pl-3.text-sm.text-gray-900{:placeholder => "Select Lab", :type => "text"}/
-  
+
+-# Inputbox with search icon
+%label.text-sm.text-gray-700.font-medium Label
+.relative
+  .absolute.top-0.bottom-0.left-0.pl-3.flex.items-center.pointer-events-auto
+    %svg.text-gray-500{:fill => "currentColor", :height => "16", :viewbox => "0 0 16 16", :width => "16", :xmlns => "http://www.w3.org/2000/svg"}
+      %g{"fill-rule" => "evenodd"}
+        %path{:d => "M6.5 13a6.5 6.5 0 110-13 6.5 6.5 0 010 13zm0-1a5.5 5.5 0 100-11 5.5 5.5 0 000 11z", "fill-rule" => "nonzero"}
+        %path{:d => "M14.854 14.146a.5.5 0 11-.708.708l-3.758-3.758a.5.5 0 11.708-.708l3.758 3.758z"}
+  %input.w-full.border.border-slate-300.rounded.py-2.pl-10.text-sm.text-gray-900{:placeholder => "Type here", :type => "text"}/
 ```
