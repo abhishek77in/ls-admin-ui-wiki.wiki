@@ -4,5 +4,5 @@
 ```haml
 %label.text-slate-700.text-sm.mb-1
   Label
-%textarea.border-gray-300.h-20.block.shadow-none.text-sm.w-full.p-2.text-slate-700.rounded-lg.focus:border-blue-500.focus:ring-blue-500{:type => "text"}
+%textarea.border-gray-300.h-20.block.shadow-none.text-sm.w-full.p-2.text-slate-700.rounded-lg.focus:border-indigo-500.focus:ring-indigo-500{:type => "text"}
 ```
