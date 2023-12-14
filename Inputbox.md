@@ -37,5 +37,5 @@
   .absolute.px-2.py-2.flex.items-end.pointer-events-auto.border-r.border-gray-300.bg-slate-50.rounded-l-lg.h-9.top-px.left-px{style:'height: 34px;'}
     .flex.items-end.text-sm.font-medium.text-gray-700.leading-4
       +91
-  %input.border-gray-300.h-9.block.shadow-none.text-sm.w-full.pl-12.p-2.text-slate-700.rounded-lg.focus:border-blue-500.focus:ring-blue-500{:type => "text"}/
+  %input.border-gray-300.h-9.block.shadow-none.text-sm.w-full.pl-12.p-2.text-slate-700.rounded-lg.focus:border-indigo-500.focus:ring-indigo-500{:type => "text"}/
 ```
