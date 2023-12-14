@@ -27,8 +27,9 @@
 
 ```
 
-![Screenshot 2023-12-14 at 4 27 49 PM](https://github.com/abhishek77in/ls-admin-ui-wiki/assets/56148328/c85e865f-0dd8-48b1-a941-8f64dc49d075)
 
+
+![Screenshot 2023-12-14 at 4 27 49 PM](https://github.com/abhishek77in/ls-admin-ui-wiki/assets/56148328/c85e865f-0dd8-48b1-a941-8f64dc49d075)
 ### Inputbox with country code.
 ```haml
 %label.text-sm.text-gray-700.font-medium.mb-1 Mobile no.
