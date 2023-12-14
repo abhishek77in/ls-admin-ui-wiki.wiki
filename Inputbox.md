@@ -26,3 +26,15 @@
   %input.w-full.border.border-slate-300.rounded.py-2.pl-10.text-sm.text-gray-900{:placeholder => "Type here", :type => "text"}/
 
 ```
+
+![Screenshot 2023-12-14 at 4 27 49 PM](https://github.com/abhishek77in/ls-admin-ui-wiki/assets/56148328/c85e865f-0dd8-48b1-a941-8f64dc49d075)
+
+### Inputbox with country code.
+```haml
+%label.text-sm.text-gray-700.font-medium.mb-1 Mobile no.
+.relative
+  .absolute.px-2.py-2.flex.items-end.pointer-events-auto.border-r.border-gray-300.bg-slate-50.rounded-l-lg.h-9.top-px.left-px{style:'height: 34px;'}
+    .flex.items-end.text-sm.font-medium.text-gray-700.leading-4
+      +91
+  %input.border-gray-300.h-9.block.shadow-none.text-sm.w-full.pl-12.p-2.text-slate-700.rounded-lg.focus:border-blue-500.focus:ring-blue-500{:type => "text"}/
+```
