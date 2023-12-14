@@ -1,3 +1,5 @@
+![Screenshot 2023-12-14 at 1 20 58 PM](https://github.com/abhishek77in/ls-admin-ui-wiki/assets/56148328/ce16c75f-5671-42a5-9352-ee599fa8d50b)
+
 ### Normal table
 ```haml
 .overflow-x-auto.shadow-sm.mb-4.rounded-lg.border.border-slate-200
