@@ -1,3 +1,6 @@
+![Screenshot 2023-12-14 at 1 12 17 PM](https://github.com/abhishek77in/ls-admin-ui-wiki/assets/56148328/18231cd8-f1e1-4a50-8cc8-8eb1e2f2ffbb)
+
+
 ### Gray spinner loaded
 ```haml
 %svg.h-5.w-5.mr-2.text-gray-500.spinner-svg{:viewbox => "0 0 24 24"}
