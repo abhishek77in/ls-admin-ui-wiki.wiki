@@ -60,7 +60,7 @@
 ![Screenshot 2024-01-08 at 4 12 50 PM](https://github.com/abhishek77in/ls-admin-ui-wiki/assets/56148328/b97123c6-cc33-4908-829f-e96e38c0de9f)
 ### Purple Outline button
 ```haml
-%button.py-2.px-3.inline-flex.items-center.rounded-md.bg-white.border.text-sm.font-medium.border-indigo-500.hover:bg-indigo-700.hover:text-white.focus:ring-indigo-300.focus:border-indigo-500.focus:ring-offset-0.focus:ring 
+%button.py-2.px-3.inline-flex.items-center.rounded-md.bg-white.border.text-sm.text-indigo-600.font-medium.border-indigo-500.hover:bg-indigo-700.hover:text-white.focus:ring-indigo-300.focus:border-indigo-500.focus:ring-offset-0.focus:ring 
   = raw plus_icon("inline flex-shrink-0 h-4 w-4 mr-1")
   Save
 ```
