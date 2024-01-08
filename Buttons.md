@@ -57,7 +57,7 @@
 
 ```
 
-![Screenshot 2024-01-08 at 4 12 50 PM](https://github.com/abhishek77in/ls-admin-ui-wiki/assets/56148328/b97123c6-cc33-4908-829f-e96e38c0de9f)
+![Screenshot 2024-01-08 at 4 15 23 PM](https://github.com/abhishek77in/ls-admin-ui-wiki/assets/56148328/e92112cb-3b68-4174-b755-04bb00259dbe)
 ### Purple Outline button
 ```haml
 %button.py-2.px-3.inline-flex.items-center.rounded-md.bg-white.border.text-sm.text-indigo-600.font-medium.border-indigo-500.hover:bg-indigo-700.hover:text-white.focus:ring-indigo-300.focus:border-indigo-500.focus:ring-offset-0.focus:ring 
