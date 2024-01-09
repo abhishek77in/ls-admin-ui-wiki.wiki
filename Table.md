@@ -6,7 +6,6 @@
   %table.w-full.text-xs.text-left.border-collapse.bg-white
     %thead.text-xs.leading-5.uppercase.border-b-1.border-slate-200.text-slate-500.bg-slate-50
       %tr.border-b.border-slate-200
-        // To increase column width refer width classes on https://tailwindcss.com/docs/width
         %th.px-2.py-2.w-12.wsn.font-medium
           S.no
         %th.px-2.py-2.w-48.wsn.font-medium
