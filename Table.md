@@ -1,3 +1,6 @@
+### Note
+To increase column width refer width classes on https://tailwindcss.com/docs/width
+
 ![Screenshot 2023-12-14 at 1 20 58 PM](https://github.com/abhishek77in/ls-admin-ui-wiki/assets/56148328/ce16c75f-5671-42a5-9352-ee599fa8d50b)
 
 ### Normal table
